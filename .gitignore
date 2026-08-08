@@ -1,0 +1,33 @@
+# Dependencies & secrets
+node_modules/
+demo/node_modules/
+demo/.next/
+demo/out/
+.env
+.env.local
+.env.*.local
+demo/.env
+demo/.env.local
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+screenshots/.playwright-output/
+
+# Generated screenshots (keep folder via .gitkeep; ignore PNGs + reports)
+screenshots/**/*.png
+screenshots/report.json
+screenshots/run.log
+!screenshots/.gitkeep
+!screenshots/desktop/.gitkeep
+!screenshots/mobile/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+*.zip

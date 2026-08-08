@@ -1,0 +1,21 @@
+{
+  "name": "panelshop-screenshots",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright screenshot automation for PanelShop WordPress plugin (portfolio / docs).",
+  "scripts": {
+    "screenshots": "node scripts/screenshots/capture.mjs",
+    "screenshots:desktop": "node scripts/screenshots/capture.mjs --viewport=desktop",
+    "screenshots:mobile": "node scripts/screenshots/capture.mjs --viewport=mobile",
+    "screenshots:admin": "node scripts/screenshots/capture.mjs --suite=admin",
+    "screenshots:frontend": "node scripts/screenshots/capture.mjs --suite=frontend",
+    "screenshots:headed": "node scripts/screenshots/capture.mjs --headed"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "playwright": "^1.50.1"
+  }
+}
