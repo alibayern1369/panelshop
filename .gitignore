@@ -17,12 +17,15 @@ demo/.env.local
 screenshots/.playwright-output/
 
 # Generated screenshots (keep folder via .gitkeep; ignore PNGs + reports)
+# Case-study screenshots under docs/ ARE committed
 screenshots/**/*.png
+!docs/screenshots/**/*.png
 screenshots/report.json
 screenshots/run.log
 !screenshots/.gitkeep
 !screenshots/desktop/.gitkeep
 !screenshots/mobile/.gitkeep
+!docs/screenshots/.gitkeep
 
 # OS / editor
 .DS_Store

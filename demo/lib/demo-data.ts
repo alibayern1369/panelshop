@@ -39,7 +39,7 @@ export const SAMPLE_CART: CartItem[] = [
     variant: 'مشکی / ۴۲',
     price: 1890000,
     qty: 1,
-    image: '👟',
+    image: '',
   },
   {
     id: '2',
@@ -47,7 +47,7 @@ export const SAMPLE_CART: CartItem[] = [
     variant: 'خاکستری',
     price: 245000,
     qty: 2,
-    image: '🧦',
+    image: '',
   },
 ];
 
@@ -102,9 +102,9 @@ export const SHIPPING_METHODS = [
 ];
 
 export const PAYMENT_METHODS = [
-  { id: 'zarinpal', name: 'پرداخت آنلاین (زرین‌پال)', desc: 'کارت‌های شتاب', icon: '💳' },
-  { id: 'snapppay', name: 'اسنپ‌پی', desc: '۴ قسط بدون سود', icon: '📲' },
-  { id: 'cod', name: 'پرداخت در محل', desc: 'نقدی هنگام تحویل', icon: '💵' },
+  { id: 'zarinpal', name: 'پرداخت آنلاین (زرین‌پال)', desc: 'کارت‌های شتاب', icon: 'card' },
+  { id: 'snapppay', name: 'اسنپ‌پی', desc: '۴ قسط بدون سود', icon: 'card' },
+  { id: 'cod', name: 'پرداخت در محل', desc: 'نقدی هنگام تحویل', icon: 'card' },
 ];
 
 export function formatToman(n: number): string {

@@ -1,48 +1,28 @@
 import Link from 'next/link';
 
 const flows = [
-  {
-    href: '/login',
-    title: 'ورود OTP',
-    desc: 'شماره → کد شبیه‌سازی‌شده → ثبت‌نام → ورود',
-  },
-  {
-    href: '/cart',
-    title: 'سبد خرید',
-    desc: 'تغییر تعداد، حذف آیتم، رفتن به تسویه',
-  },
-  {
-    href: '/checkout',
-    title: 'تسویه سه‌مرحله‌ای',
-    desc: 'آدرس، ارسال، پرداخت — کاملاً کلیک‌پذیر',
-  },
-  {
-    href: '/account',
-    title: 'داشبورد کاربری',
-    desc: 'تب‌ها، سفارش‌ها، آدرس، علاقه‌مندی، خروج',
-  },
-  {
-    href: '/thank-you',
-    title: 'صفحه تشکر',
-    desc: 'نتیجه ثبت سفارش در دمو',
-  },
+  { href: '/login', title: 'ورود OTP', desc: 'شماره موبایل، کد تأیید شبیه‌سازی‌شده، تکمیل ثبت‌نام' },
+  { href: '/cart', title: 'سبد خرید', desc: 'اقلام، تعداد، جمع و رفتن به تسویه' },
+  { href: '/checkout', title: 'تسویه سه‌مرحله‌ای', desc: 'آدرس، ارسال، پرداخت — همان UI افزونه' },
+  { href: '/account', title: 'داشبورد کاربری', desc: 'آمار، سفارش‌ها، آدرس، علاقه‌مندی، اعلان' },
+  { href: '/thank-you', title: 'صفحه تشکر', desc: 'تایم‌لاین وضعیت و جزئیات سفارش' },
 ];
 
 export default function HomePage() {
   return (
     <main className="ps-demo-hub" dir="rtl">
-      <p style={{ color: '#2563eb', fontWeight: 700, marginBottom: 8 }}>PanelShop Interactive Demo</p>
+      <p style={{ color: 'var(--ps-primary-600)', fontWeight: 700, marginBottom: 8 }}>Interactive UI Demo</p>
       <h1 className="ps-demo-hub-brand">پنل‌شاپ</h1>
       <p className="ps-demo-hub-lead">
-        دموی تعاملی UI واقعی پلاگین — بدون وردپرس و بدون پیامک. روی دکمه‌ها کلیک کنید، مراحل ورود و
-        چک‌اوت را طی کنید، تب‌های داشبورد را عوض کنید.
+        این یک دموی تعاملی از رابط کاربری واقعی افزونه PanelShop است — با همان ساختار بصری ورود، سبد، چک‌اوت و
+        داشبورد. پیامک واقعی ارسال نمی‌شود؛ برای تست OTP از کد <b dir="ltr">12345</b> استفاده کنید.
       </p>
       <div className="ps-demo-hub-actions">
         <Link href="/login" className="ps-btn ps-btn-primary">
-          شروع از ورود
+          شروع تجربه ورود
         </Link>
-        <Link href="/checkout" className="ps-btn ps-btn-ghost">
-          برو به تسویه حساب
+        <Link href="/checkout" className="ps-btn ps-btn-outline">
+          مشاهده تسویه حساب
         </Link>
       </div>
       <div className="ps-demo-hub-grid">
